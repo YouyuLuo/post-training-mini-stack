@@ -1,0 +1,31 @@
+# outputs / checkpoints / data
+outputs/
+data/*.jsonl
+data/*.json
+
+# logs & tracking
+*.log
+*.out
+*.err
+wandb/
+
+# python cache
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# env
+.venv/
+.env
+
+# editors & OS
+.vscode/
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+
+# large artifacts
+*.pt
+*.bin
+*.safetensors
+*.ckpt
